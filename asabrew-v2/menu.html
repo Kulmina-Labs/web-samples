@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu Asa Brew — Kopi, Mocktail, Nasi Goreng | Pontianak</title>
+  <meta name="description" content="Menu lengkap dan harga Asa Brew Pontianak: signature coffee, latte, americano series, mocktail, mains, rice platter, pasta, snacks, dan dimsum.">
+  <meta name="theme-color" content="#FBF1DE">
+  <link rel="icon" href="img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,600;1,9..144,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="bar" id="bar">
+    <div class="wrap bar__in">
+      <a href="index.html" class="logo" aria-label="Asa Brew, ke beranda">
+        <svg viewBox="0 0 40 34" aria-hidden="true"><path d="M3 31C3 14 11 2 20 2s17 12 17 29Z" fill="#C8312B"/><path d="M6 19q3.5-3.2 7 0t7 0 7 0 7 0" stroke="#FBF1DE" stroke-width="2.6" fill="none"/><path d="M5 25.5q3.75-3.2 7.5 0t7.5 0 7.5 0 7.5 0" stroke="#FBF1DE" stroke-width="2.6" fill="none"/></svg>
+        <span class="logo__word"><b>ASA</b><small>BREW</small></span>
+      </a>
+      <p class="status-pill" data-status style="margin:0"><i></i><b data-status-text>Buka</b><span>09.00–00.00</span></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="mhero wrap">
+      <p class="eyebrow rise">Asa Brew · Pontianak</p>
+      <h1 class="rise" style="--d:.08s">Menu <em>kami</em></h1>
+      <p class="rise" style="--d:.16s">Pesan langsung ke kasir. Harga dalam ribuan rupiah (K).</p>
+    </section>
+    <div class="mtools">
+      <div class="wrap mtools__in">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Cari menu</span>
+          <input id="menu-search" type="search" placeholder="Cari latte, mojito, nasi goreng…" autocomplete="off">
+        </label>
+        <nav class="chips" id="menu-chips" aria-label="Kategori menu"></nav>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="menu-grid" id="menu-root"></div>
+      <p class="empty" id="menu-empty" hidden>Menu tidak ditemukan. Coba kata lain, atau tanya langsung ke kasir.</p>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="tiles tiles--thin" aria-hidden="true"></div>
+    <div class="wrap foot__in">
+      <div class="foot__brand"><b>Asa Brew</b><span>Jl. Gusti Hamzah (Pancasila) No. 6, Pontianak</span></div>
+      <nav aria-label="Tautan">
+        <a href="index.html">Beranda</a>
+        <a href="https://www.instagram.com/asa.brew" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/628216293535" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+      <small>© 2026 Asa Brew · Website oleh <a href="https://kulminalabs.com" target="_blank" rel="noopener">Kulmina Labs</a></small>
+    </div>
+  </footer>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
