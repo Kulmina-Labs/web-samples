@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empat Visual | Foto Wisuda Pontianak</title>
+<meta name="claude:search" content="Situs portofolio fotografer wisuda Empat Visual versi 2: tampilan gelap sinematik dengan aksen emas, slideshow foto di hero, galeri kampus yang digeser horizontal, teks yang menyala saat di-scroll, dan tombol booking WhatsApp.">
+<meta name="description" content="Empat Visual, fotografer wisuda di Pontianak dan Landak. Foto wisuda outdoor dan indoor untuk UNTAN, POLNEP, IAIN, UPB, UPGRI dan kampus lainnya. Booking via WhatsApp.">
+<meta property="og:title" content="Empat Visual | Foto Wisuda Pontianak">
+<meta property="og:image" content="assets/img/foto/untan-wilsa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a href="index.html" class="brand" aria-label="Empat Visual, ke beranda">
+      <span class="brand__name">EMPAT VISUAL</span>
+      <span class="brand__sub">GRADUATION · PONTIANAK</span>
+    </a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="menu" aria-label="Menu utama">
+      <a href="#kampus">KAMPUS</a>
+      <a href="#momen">MOMEN</a>
+      <a href="#booking">CARA BOOKING</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn--gold" data-wa href="#">BOOKING</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero__txt">
+      <p class="kicker" style="animation:fadeUp 1s var(--ease) .2s both">FOTO WISUDA · PONTIANAK &amp; LANDAK</p>
+      <h1>
+        <span class="line"><span style="--d:.25s">Rayakan</span></span>
+        <span class="line"><span style="--d:.4s">kelulusanmu</span></span>
+        <span class="line"><span style="--d:.55s">dalam <em>cahaya</em></span></span>
+        <span class="line"><span style="--d:.7s"><em>terbaiknya.</em></span></span>
+      </h1>
+      <p class="hero__lead">Foto wisuda dengan nuansa hangat dan sinematik. Kami arahkan pose dan lokasi, kamu cukup datang dan menikmati harinya.</p>
+      <div class="hero__cta">
+        <a class="btn btn--gold" data-wa href="#">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>
+          BOOKING VIA WHATSAPP</a>
+        <a class="btn btn--ghost" href="#kampus">LIHAT GALERI</a>
+      </div>
+    </div>
+    <div class="hero__frame" id="slides" aria-label="Contoh foto wisuda">
+      <div class="hero__meta"><span id="slide-cap">WILSA · UNTAN</span><span class="hero__count" id="slide-no">01 / 04</span></div>
+      <div class="hero__bar" id="slide-bar"></div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><i></i>SCROLL</div>
+  </section>
+
+  <section class="logos" aria-label="Kampus yang pernah kami potret">
+    <div class="marquee" id="marquee"></div>
+  </section>
+
+  <section class="statement">
+    <div class="wrap">
+      <p class="kicker" data-reveal>TENTANG EMPAT VISUAL</p>
+      <p id="statement">Kami tidak hanya memotret toga dan medali. Kami memotret perjalananmu sampai di titik ini, dengan cahaya hangat, arahan yang santai, dan hasil yang ingin kamu pajang selamanya.</p>
+    </div>
+  </section>
+
+  <section class="section" id="kampus" style="padding-top:0">
+    <div class="wrap sec-head">
+      <div data-reveal>
+        <p class="kicker">GALERI PER KAMPUS</p>
+        <h2 class="title">Temukan <em>kampusmu.</em></h2>
+        <p>Geser untuk melihat sesi wisuda di tiap kampus yang pernah kami potret.</p>
+      </div>
+      <div class="arrows" data-reveal style="--d:.1s">
+        <button type="button" id="prev" aria-label="Geser ke kiri"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button type="button" id="next" aria-label="Geser ke kanan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="strip" id="strip" tabindex="0" aria-label="Daftar kampus" data-stagger="0.08"></div>
+  </section>
+
+  <section class="section" id="momen" style="background:var(--bg2)">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <div>
+          <p class="kicker">MOMEN PILIHAN</p>
+          <h2 class="title">Setiap frame, <em>satu cerita.</em></h2>
+        </div>
+        <a class="btn btn--ghost" href="galeri.html">SEMUA GALERI</a>
+      </div>
+      <div class="show" id="show"></div>
+    </div>
+  </section>
+
+  <section class="section" id="booking">
+    <div class="wrap">
+      <div data-reveal>
+        <p class="kicker">CARA BOOKING</p>
+        <h2 class="title">Empat langkah, <em>tanpa ribet.</em></h2>
+      </div>
+      <div class="steps-box" id="steps">
+      <span class="steps__track" aria-hidden="true"></span><span class="steps__fill" id="steps-fill" aria-hidden="true"></span>
+      <ol class="steps">
+        <li><div class="dot">1</div><h3>Chat WhatsApp</h3><p>Kirim nama, kampus, dan tanggal wisuda. Kami cek jadwal yang tersedia.</p></li>
+        <li><div class="dot">2</div><h3>Pilih paket &amp; lokasi</h3><p>Kami kirim pricelist dan bantu memilih lokasi yang cocok.</p></li>
+        <li><div class="dot">3</div><h3>Kunci tanggal</h3><p>Bayar DP untuk mengamankan jadwal sesimu.</p></li>
+        <li><div class="dot">4</div><h3>Sesi &amp; hasil foto</h3><p>Hari H kita foto bersama, hasil editan dikirim sesuai paket.</p></li>
+      </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" aria-label="Testimoni">
+    <div class="wrap">
+      <div data-reveal style="margin-bottom:48px">
+        <p class="kicker">TESTIMONI</p>
+        <h2 class="title">Kata <em>mereka.</em></h2>
+      </div>
+      <div class="testi" data-stagger="0.12">
+        <figure><blockquote>“[Testimoni klien 1 — akan diisi testimoni asli.]”</blockquote><figcaption>[NAMA] · [KAMPUS]</figcaption></figure>
+        <figure><blockquote>“[Testimoni klien 2 — akan diisi testimoni asli.]”</blockquote><figcaption>[NAMA] · [KAMPUS]</figcaption></figure>
+        <figure><blockquote>“[Testimoni klien 3 — akan diisi testimoni asli.]”</blockquote><figcaption>[NAMA] · [KAMPUS]</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:var(--bg2)">
+    <div class="wrap faq-wrap">
+      <div data-reveal>
+        <p class="kicker">FAQ</p>
+        <h2 class="title">Yang sering <em>ditanyakan.</em></h2>
+      </div>
+      <div class="faq" data-stagger="0.07">
+        <details open><summary>Berapa harga paket foto wisuda?</summary><p>Pricelist lengkap kami kirim lewat WhatsApp, menyesuaikan durasi, lokasi, dan jumlah orang.</p></details>
+        <details><summary>Berapa lama sesi fotonya?</summary><p>[Durasi sesi per paket.]</p></details>
+        <details><summary>Kapan hasil foto dikirim?</summary><p>[Estimasi waktu pengiriman hasil edit.]</p></details>
+        <details><summary>Bisa foto bersama keluarga atau teman?</summary><p>[Ketentuan foto grup / tambahan orang.]</p></details>
+        <details><summary>Bagaimana kalau hujan atau jadwal berubah?</summary><p>[Kebijakan reschedule.]</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta__bg" data-parallax="0.12" style="background-image:url('assets/img/foto/iain-lili.jpg')"></div>
+    <div class="cta__ticker" aria-hidden="true">
+      <span>Booking sesimu <em>sekarang</em> —</span><span>Booking sesimu <em>sekarang</em> —</span>
+      <span>Booking sesimu <em>sekarang</em> —</span><span>Booking sesimu <em>sekarang</em> —</span>
+    </div>
+    <h2 class="kicker" style="position:relative;justify-content:center;margin:36px 0 0">CERITA KELULUSANMU MENUNGGU</h2>
+    <p>Jadwal wisuda cepat penuh. Chat kami sekarang untuk cek tanggal yang masih tersedia.</p>
+    <a class="btn btn--gold" data-wa href="#">CHAT KAMI DI WHATSAPP</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__top">
+    <div><div class="brand__name">EMPAT VISUAL</div><p style="margin:8px 0 0">Foto wisuda · Pontianak · Landak · Indonesia</p></div>
+    <div class="footer__links">
+      <a data-wa href="#">WhatsApp 0851-7116-9585</a>
+      <a href="https://instagram.com/empatvisual" target="_blank" rel="noopener">Instagram @empatvisual</a>
+    </div>
+  </div>
+  <div class="wrap footer__bot"><span>© <span id="year">2026</span> Empat Visual. Semua hak dilindungi.</span><span>Website oleh Kulmina Labs</span></div>
+</footer>
+
+<a class="wa-float" data-wa href="#" aria-label="Chat WhatsApp Empat Visual">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>
+</a>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/anim.js"></script>
+</body>
+</html>

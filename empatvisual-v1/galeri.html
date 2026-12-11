@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeri Kampus | Empat Visual</title>
+<meta name="claude:search" content="Halaman galeri foto wisuda per kampus untuk Empat Visual: grid masonry dengan lightbox, pilihan kampus dan tombol booking WhatsApp.">
+<meta name="description" content="Galeri foto wisuda Empat Visual per kampus di Pontianak.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a href="index.html" class="brand" aria-label="Empat Visual, ke beranda">
+      <span class="brand__name">EMPAT VISUAL</span>
+      <span class="brand__sub">GRADUATION · PONTIANAK</span>
+    </a>
+    <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="menu" aria-label="Menu utama">
+      <a href="index.html">BERANDA</a>
+      <a href="index.html#galeri" class="is-active">GALERI KAMPUS</a>
+      <a href="index.html#tentang">TENTANG</a>
+      <a href="index.html#booking">CARA BOOKING</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn--dark" data-wa href="#">BOOKING SESI</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap" style="padding-top:64px;padding-bottom:48px">
+    <nav class="crumb" data-reveal aria-label="Breadcrumb"><a href="index.html">BERANDA</a> / <a href="index.html#galeri">GALERI KAMPUS</a> / <span id="crumb-now">KAMPUS</span></nav>
+    <div class="sec-head" style="margin:0" data-reveal>
+      <div>
+        <h1 class="page-title" id="k-nama">Galeri Kampus</h1>
+        <p class="lead" id="k-desc" style="margin:14px 0 0;color:var(--muted);max-width:560px"></p>
+      </div>
+      <p id="k-count" style="margin:0;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--muted)"></p>
+    </div>
+    <div class="chips" data-reveal style="--d:.15s" id="chips" aria-label="Pilih kampus"></div>
+  </section>
+
+  <section class="wrap" style="padding-bottom:96px" aria-label="Galeri foto">
+    <div class="masonry" id="gallery" data-stagger="0.1"></div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2 id="band-title" data-reveal>Amankan jadwal wisudamu lebih awal.</h2>
+      <a class="btn btn--solid" id="band-btn" href="#" target="_blank" rel="noopener">BOOKING VIA WHATSAPP</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__bot" style="border-top:0;padding-top:28px"><span>© <span id="year">2026</span> Empat Visual · WhatsApp 0851-7116-9585 · @empatvisual</span><span>Website oleh Kulmina Labs</span></div>
+</footer>
+
+<a class="wa-float" data-wa href="#" aria-label="Chat WhatsApp Empat Visual">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto diperbesar">
+  <img id="lb-img" alt="">
+  <button class="lb__close" type="button" aria-label="Tutup">×</button>
+  <button class="lb__prev" type="button" aria-label="Foto sebelumnya">‹</button>
+  <button class="lb__next" type="button" aria-label="Foto berikutnya">›</button>
+  <p class="lb__cap" id="lb-cap"></p>
+</div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/anim.js"></script>
+</body>
+</html>
